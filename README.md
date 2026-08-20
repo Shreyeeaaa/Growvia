@@ -1,2 +1,2 @@
 # Growvia
-Growvia - Adaptive AI Tutor for Learning - Disadvanataged Children
+Growvia - Adaptive AI Tutor for Learning 
